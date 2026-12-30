@@ -1,0 +1,608 @@
+{
+  "id": "airy",
+  "name": "Лёгкие образы",
+  "description": "100 лаконичных сюрреалистичных карточек с воздухом и одной сильной метафорой",
+  "cover": "thumb/001.webp",
+  "cards": [
+    {
+      "id": "airy-001",
+      "thumb": "thumb/001.webp",
+      "full": "full/001.webp",
+      "title": "Красный зонт и ключ"
+    },
+    {
+      "id": "airy-002",
+      "thumb": "thumb/002.webp",
+      "full": "full/002.webp",
+      "title": "Дверь в ночь на пустом пляже"
+    },
+    {
+      "id": "airy-003",
+      "thumb": "thumb/003.webp",
+      "full": "full/003.webp",
+      "title": "Кит из кофейного пара"
+    },
+    {
+      "id": "airy-004",
+      "thumb": "thumb/004.webp",
+      "full": "full/004.webp",
+      "title": "Кот в пальто на скамейке"
+    },
+    {
+      "id": "airy-005",
+      "thumb": "thumb/005.webp",
+      "full": "full/005.webp",
+      "title": "Лестница к луне"
+    },
+    {
+      "id": "airy-006",
+      "thumb": "thumb/006.webp",
+      "full": "full/006.webp",
+      "title": "Рыба в птичьей клетке"
+    },
+    {
+      "id": "airy-007",
+      "thumb": "thumb/007.webp",
+      "full": "full/007.webp",
+      "title": "Тень-птица"
+    },
+    {
+      "id": "airy-008",
+      "thumb": "thumb/008.webp",
+      "full": "full/008.webp",
+      "title": "Облако на поводке"
+    },
+    {
+      "id": "airy-009",
+      "thumb": "thumb/009.webp",
+      "full": "full/009.webp",
+      "title": "Луна на верёвке для белья"
+    },
+    {
+      "id": "airy-010",
+      "thumb": "thumb/010.webp",
+      "full": "full/010.webp",
+      "title": "Часы, тающие на ветке"
+    },
+    {
+      "id": "airy-011",
+      "thumb": "thumb/011.webp",
+      "full": "full/011.webp",
+      "title": "Слон на одуванчике"
+    },
+    {
+      "id": "airy-012",
+      "thumb": "thumb/012.webp",
+      "full": "full/012.webp",
+      "title": "Дом с крыльями"
+    },
+    {
+      "id": "airy-013",
+      "thumb": "thumb/013.webp",
+      "full": "full/013.webp",
+      "title": "Чайник, поливающий цветок"
+    },
+    {
+      "id": "airy-014",
+      "thumb": "thumb/014.webp",
+      "full": "full/014.webp",
+      "title": "Человек с зонтом из листьев"
+    },
+    {
+      "id": "airy-015",
+      "thumb": "thumb/015.webp",
+      "full": "full/015.webp",
+      "title": "Рыбак ловит облако"
+    },
+    {
+      "id": "airy-016",
+      "thumb": "thumb/016.webp",
+      "full": "full/016.webp",
+      "title": "Лодка в пустыне"
+    },
+    {
+      "id": "airy-017",
+      "thumb": "thumb/017.webp",
+      "full": "full/017.webp",
+      "title": "Яблоко с окном"
+    },
+    {
+      "id": "airy-018",
+      "thumb": "thumb/018.webp",
+      "full": "full/018.webp",
+      "title": "Жираф, достающий звезду"
+    },
+    {
+      "id": "airy-019",
+      "thumb": "thumb/019.webp",
+      "full": "full/019.webp",
+      "title": "Бумажный кораблик в луже неба"
+    },
+    {
+      "id": "airy-020",
+      "thumb": "thumb/020.webp",
+      "full": "full/020.webp",
+      "title": "Медведь и воздушный шарик"
+    },
+    {
+      "id": "airy-021",
+      "thumb": "thumb/021.webp",
+      "full": "full/021.webp",
+      "title": "Лестница, ведущая в никуда"
+    },
+    {
+      "id": "airy-022",
+      "thumb": "thumb/022.webp",
+      "full": "full/022.webp",
+      "title": "Сова с фонариком"
+    },
+    {
+      "id": "airy-023",
+      "thumb": "thumb/023.webp",
+      "full": "full/023.webp",
+      "title": "Дерево, растущее из книги"
+    },
+    {
+      "id": "airy-024",
+      "thumb": "thumb/024.webp",
+      "full": "full/024.webp",
+      "title": "Человек, несущий свой дом"
+    },
+    {
+      "id": "airy-025",
+      "thumb": "thumb/025.webp",
+      "full": "full/025.webp",
+      "title": "Пингвин в пустыне"
+    },
+    {
+      "id": "airy-026",
+      "thumb": "thumb/026.webp",
+      "full": "full/026.webp",
+      "title": "Облако, из которого идёт дождь в чашку"
+    },
+    {
+      "id": "airy-027",
+      "thumb": "thumb/027.webp",
+      "full": "full/027.webp",
+      "title": "Зеркало, отражающее другое небо"
+    },
+    {
+      "id": "airy-028",
+      "thumb": "thumb/028.webp",
+      "full": "full/028.webp",
+      "title": "Лиса и её тень-заяц"
+    },
+    {
+      "id": "airy-029",
+      "thumb": "thumb/029.webp",
+      "full": "full/029.webp",
+      "title": "Воздушный шар из одуванчика"
+    },
+    {
+      "id": "airy-030",
+      "thumb": "thumb/030.webp",
+      "full": "full/030.webp",
+      "title": "Улитка с домиком на спине"
+    },
+    {
+      "id": "airy-031",
+      "thumb": "thumb/031.webp",
+      "full": "full/031.webp",
+      "title": "Луна в чашке чая"
+    },
+    {
+      "id": "airy-032",
+      "thumb": "thumb/032.webp",
+      "full": "full/032.webp",
+      "title": "Человек, поливающий звёзды"
+    },
+    {
+      "id": "airy-033",
+      "thumb": "thumb/033.webp",
+      "full": "full/033.webp",
+      "title": "Верблюд с парусом"
+    },
+    {
+      "id": "airy-034",
+      "thumb": "thumb/034.webp",
+      "full": "full/034.webp",
+      "title": "Стул с крыльями"
+    },
+    {
+      "id": "airy-035",
+      "thumb": "thumb/035.webp",
+      "full": "full/035.webp",
+      "title": "Гриб-зонтик под дождём"
+    },
+    {
+      "id": "airy-036",
+      "thumb": "thumb/036.webp",
+      "full": "full/036.webp",
+      "title": "Солнце на ниточке"
+    },
+    {
+      "id": "airy-037",
+      "thumb": "thumb/037.webp",
+      "full": "full/037.webp",
+      "title": "Окно в стене облаков"
+    },
+    {
+      "id": "airy-038",
+      "thumb": "thumb/038.webp",
+      "full": "full/038.webp",
+      "title": "Рыба-воздушный змей"
+    },
+    {
+      "id": "airy-039",
+      "thumb": "thumb/039.webp",
+      "full": "full/039.webp",
+      "title": "Кактус в снегу"
+    },
+    {
+      "id": "airy-040",
+      "thumb": "thumb/040.webp",
+      "full": "full/040.webp",
+      "title": "Лампа, из которой растёт подсолнух"
+    },
+    {
+      "id": "airy-041",
+      "thumb": "thumb/041.webp",
+      "full": "full/041.webp",
+      "title": "Лодка с парусом из облака"
+    },
+    {
+      "id": "airy-042",
+      "thumb": "thumb/042.webp",
+      "full": "full/042.webp",
+      "title": "Человек в банке"
+    },
+    {
+      "id": "airy-043",
+      "thumb": "thumb/043.webp",
+      "full": "full/043.webp",
+      "title": "Слон, поливающий себя радугой"
+    },
+    {
+      "id": "airy-044",
+      "thumb": "thumb/044.webp",
+      "full": "full/044.webp",
+      "title": "Луна-качели"
+    },
+    {
+      "id": "airy-045",
+      "thumb": "thumb/045.webp",
+      "full": "full/045.webp",
+      "title": "Дерево с лампочками-плодами"
+    },
+    {
+      "id": "airy-046",
+      "thumb": "thumb/046.webp",
+      "full": "full/046.webp",
+      "title": "Кот, играющий с клубком пряжи-планетой"
+    },
+    {
+      "id": "airy-047",
+      "thumb": "thumb/047.webp",
+      "full": "full/047.webp",
+      "title": "Чемодан, из которого растут цветы"
+    },
+    {
+      "id": "airy-048",
+      "thumb": "thumb/048.webp",
+      "full": "full/048.webp",
+      "title": "Воздушный шар, привязанный к улитке"
+    },
+    {
+      "id": "airy-049",
+      "thumb": "thumb/049.webp",
+      "full": "full/049.webp",
+      "title": "Гора в ботинке"
+    },
+    {
+      "id": "airy-050",
+      "thumb": "thumb/050.webp",
+      "full": "full/050.webp",
+      "title": "Птицы, летящие из раскрытой ладони"
+    },
+    {
+      "id": "airy-051",
+      "thumb": "thumb/051.webp",
+      "full": "full/051.webp",
+      "title": "Дождь из конфет"
+    },
+    {
+      "id": "airy-052",
+      "thumb": "thumb/052.webp",
+      "full": "full/052.webp",
+      "title": "Мост между двумя облаками"
+    },
+    {
+      "id": "airy-053",
+      "thumb": "thumb/053.webp",
+      "full": "full/053.webp",
+      "title": "Рыба на велосипеде"
+    },
+    {
+      "id": "airy-054",
+      "thumb": "thumb/054.webp",
+      "full": "full/054.webp",
+      "title": "Луна, спящая в гамаке"
+    },
+    {
+      "id": "airy-055",
+      "thumb": "thumb/055.webp",
+      "full": "full/055.webp",
+      "title": "Чашка, полная моря"
+    },
+    {
+      "id": "airy-056",
+      "thumb": "thumb/056.webp",
+      "full": "full/056.webp",
+      "title": "Человек с головой-лампочкой"
+    },
+    {
+      "id": "airy-057",
+      "thumb": "thumb/057.webp",
+      "full": "full/057.webp",
+      "title": "Заяц на ходулях"
+    },
+    {
+      "id": "airy-058",
+      "thumb": "thumb/058.webp",
+      "full": "full/058.webp",
+      "title": "Дерево-облако"
+    },
+    {
+      "id": "airy-059",
+      "thumb": "thumb/059.webp",
+      "full": "full/059.webp",
+      "title": "Перо, падающее на весы"
+    },
+    {
+      "id": "airy-060",
+      "thumb": "thumb/060.webp",
+      "full": "full/060.webp",
+      "title": "Огромная улитка и маленький город"
+    },
+    {
+      "id": "airy-061",
+      "thumb": "thumb/061.webp",
+      "full": "full/061.webp",
+      "title": "Солнце в кармане"
+    },
+    {
+      "id": "airy-062",
+      "thumb": "thumb/062.webp",
+      "full": "full/062.webp",
+      "title": "Лодка из листа"
+    },
+    {
+      "id": "airy-063",
+      "thumb": "thumb/063.webp",
+      "full": "full/063.webp",
+      "title": "Пингвин с мороженым"
+    },
+    {
+      "id": "airy-064",
+      "thumb": "thumb/064.webp",
+      "full": "full/064.webp",
+      "title": "Поющая птица на проводе"
+    },
+    {
+      "id": "airy-065",
+      "thumb": "thumb/065.webp",
+      "full": "full/065.webp",
+      "title": "Облако в форме рыбы"
+    },
+    {
+      "id": "airy-066",
+      "thumb": "thumb/066.webp",
+      "full": "full/066.webp",
+      "title": "Человек, держащий своё отражение"
+    },
+    {
+      "id": "airy-067",
+      "thumb": "thumb/067.webp",
+      "full": "full/067.webp",
+      "title": "Лягушка под листом лотоса"
+    },
+    {
+      "id": "airy-068",
+      "thumb": "thumb/068.webp",
+      "full": "full/068.webp",
+      "title": "Часы без стрелок"
+    },
+    {
+      "id": "airy-069",
+      "thumb": "thumb/069.webp",
+      "full": "full/069.webp",
+      "title": "Звезда, упавшая в траву"
+    },
+    {
+      "id": "airy-070",
+      "thumb": "thumb/070.webp",
+      "full": "full/070.webp",
+      "title": "Дом на спине черепахи"
+    },
+    {
+      "id": "airy-071",
+      "thumb": "thumb/071.webp",
+      "full": "full/071.webp",
+      "title": "Воздушные шары, поднимающие дом"
+    },
+    {
+      "id": "airy-072",
+      "thumb": "thumb/072.webp",
+      "full": "full/072.webp",
+      "title": "Арбуз-планета"
+    },
+    {
+      "id": "airy-073",
+      "thumb": "thumb/073.webp",
+      "full": "full/073.webp",
+      "title": "Кот-облако"
+    },
+    {
+      "id": "airy-074",
+      "thumb": "thumb/074.webp",
+      "full": "full/074.webp",
+      "title": "Черепаха, обогнавшая зайца"
+    },
+    {
+      "id": "airy-075",
+      "thumb": "thumb/075.webp",
+      "full": "full/075.webp",
+      "title": "Яблоко и червяк в шляпе"
+    },
+    {
+      "id": "airy-076",
+      "thumb": "thumb/076.webp",
+      "full": "full/076.webp",
+      "title": "Дерево, поливающее себя"
+    },
+    {
+      "id": "airy-077",
+      "thumb": "thumb/077.webp",
+      "full": "full/077.webp",
+      "title": "Птица в аквариуме"
+    },
+    {
+      "id": "airy-078",
+      "thumb": "thumb/078.webp",
+      "full": "full/078.webp",
+      "title": "Дорога, уходящая в небо"
+    },
+    {
+      "id": "airy-079",
+      "thumb": "thumb/079.webp",
+      "full": "full/079.webp",
+      "title": "Слон и мышка на качелях"
+    },
+    {
+      "id": "airy-080",
+      "thumb": "thumb/080.webp",
+      "full": "full/080.webp",
+      "title": "Фонарь, светящий звёздами"
+    },
+    {
+      "id": "airy-081",
+      "thumb": "thumb/081.webp",
+      "full": "full/081.webp",
+      "title": "Рыба, читающая книгу"
+    },
+    {
+      "id": "airy-082",
+      "thumb": "thumb/082.webp",
+      "full": "full/082.webp",
+      "title": "Спичка, зажигающая закат"
+    },
+    {
+      "id": "airy-083",
+      "thumb": "thumb/083.webp",
+      "full": "full/083.webp",
+      "title": "Человек, несущий облако"
+    },
+    {
+      "id": "airy-084",
+      "thumb": "thumb/084.webp",
+      "full": "full/084.webp",
+      "title": "Гриб-дом с трубой"
+    },
+    {
+      "id": "airy-085",
+      "thumb": "thumb/085.webp",
+      "full": "full/085.webp",
+      "title": "Снеговик с шарфом на ветру"
+    },
+    {
+      "id": "airy-086",
+      "thumb": "thumb/086.webp",
+      "full": "full/086.webp",
+      "title": "Чашка с парусом"
+    },
+    {
+      "id": "airy-087",
+      "thumb": "thumb/087.webp",
+      "full": "full/087.webp",
+      "title": "Сова и луна-очки"
+    },
+    {
+      "id": "airy-088",
+      "thumb": "thumb/088.webp",
+      "full": "full/088.webp",
+      "title": "Дерево с корнями в облаках"
+    },
+    {
+      "id": "airy-089",
+      "thumb": "thumb/089.webp",
+      "full": "full/089.webp",
+      "title": "Лиса, ловящая снежинку"
+    },
+    {
+      "id": "airy-090",
+      "thumb": "thumb/090.webp",
+      "full": "full/090.webp",
+      "title": "Крот с подзорной трубой"
+    },
+    {
+      "id": "airy-091",
+      "thumb": "thumb/091.webp",
+      "full": "full/091.webp",
+      "title": "Белка и огромный жёлудь"
+    },
+    {
+      "id": "airy-092",
+      "thumb": "thumb/092.webp",
+      "full": "full/092.webp",
+      "title": "Пуговица-луна"
+    },
+    {
+      "id": "airy-093",
+      "thumb": "thumb/093.webp",
+      "full": "full/093.webp",
+      "title": "Ёжик, несущий яблоко на иголках"
+    },
+    {
+      "id": "airy-094",
+      "thumb": "thumb/094.webp",
+      "full": "full/094.webp",
+      "title": "Птица, строящая гнездо из звёзд"
+    },
+    {
+      "id": "airy-095",
+      "thumb": "thumb/095.webp",
+      "full": "full/095.webp",
+      "title": "Слон из облаков над саванной"
+    },
+    {
+      "id": "airy-096",
+      "thumb": "thumb/096.webp",
+      "full": "full/096.webp",
+      "title": "Чайник-домик"
+    },
+    {
+      "id": "airy-097",
+      "thumb": "thumb/097.webp",
+      "full": "full/097.webp",
+      "title": "Балерина на одуванчике"
+    },
+    {
+      "id": "airy-098",
+      "thumb": "thumb/098.webp",
+      "full": "full/098.webp",
+      "title": "Лейка, из которой льются ноты"
+    },
+    {
+      "id": "airy-099",
+      "thumb": "thumb/099.webp",
+      "full": "full/099.webp",
+      "title": "Осьминог-жонглёр"
+    },
+    {
+      "id": "airy-100",
+      "thumb": "thumb/100.webp",
+      "full": "full/100.webp",
+      "title": "Дерево-свеча"
+    }
+  ]
+}

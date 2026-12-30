@@ -1,0 +1,19 @@
+[Unit]
+Description=Imaginarium Online Server
+After=network.target
+
+[Service]
+Type=simple
+User=imaginarium
+Group=imaginarium
+WorkingDirectory=/opt/imaginarium
+ExecStart=/opt/imaginarium/imaginarium-server --addr 127.0.0.1:8080 --web-dir /opt/imaginarium/dist --decks-dir /opt/imaginarium/decks --room-ttl 4h
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

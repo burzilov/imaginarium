@@ -1,0 +1,49 @@
+# Зависимости и сборка
+node_modules/
+dist/
+imaginarium-server
+imaginarium-server.exe
+/backend/server
+/bin/
+*.exe
+*.test
+*.out
+coverage/
+*.tsbuildinfo
+
+# В репозитории только колода «Лёгкие образы»
+decks/*
+!decks/airy/
+test-decks/
+
+# Рабочие файлы, проверки и резервные копии
+/work/
+/backup-*/
+/verify-shots/
+*-verify.png
+*.log
+logs/
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Локальные настройки и секреты
+.env
+.env.*
+*.pem
+*.key
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
